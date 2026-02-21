@@ -1,0 +1,128 @@
+.container-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    text-align: center;
+    margin-top: 5%;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    margin-top: 20px;
+}
+
+.guest {
+    border-top-left-radius: 100px;
+    border-bottom-left-radius: 100px;
+    border-right: 0;
+}
+
+#date {
+    border-right: 0;
+    border-left: 0;
+    border-radius: 0;
+    border-top: 0.8px solid black;
+    border-bottom: 0.8px solid black;
+}
+
+.time {
+    border-left: 0;
+    border-right: 0;
+    border-radius: 0;
+    border-top: 0.8px solid black;
+    border-bottom: 0.8px solid black;
+}
+
+.submit {
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+    border-left: 0;
+    background-color: black;
+}
+
+.totalbtns {
+    padding: 12px 24px 12px 24px;
+    background-color: white;
+    color: black;
+}
+
+.picture {
+    margin-left: 150px;
+    width: 80%;
+    height: 75%;
+}
+
+.image-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10%;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .container-body {
+        font-size: 2rem;
+        margin-top: 3%;
+    }
+
+    .button-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .guest {
+        border-radius: 100px;
+        border-right: 1px solid black;
+    }
+
+    #date {
+        border-radius: 100px;
+        border: 1px solid black;
+    }
+
+    .time {
+        border-radius: 100px;
+        border: 1px solid black;
+    }
+
+    .submit {
+        border-radius: 100px;
+        border-left: 1px solid black;
+    }
+
+    .totalbtns {
+        width: 250px;
+    }
+
+    .picture {
+        margin-left: 0;
+        width: 95%;
+        height: auto;
+    }
+
+    .image-container {
+        margin-top: 5%;
+    }
+}
+
+@media (max-width: 480px) {
+    .container-body {
+        font-size: 1.5rem;
+    }
+
+    .totalbtns {
+        width: 200px;
+        padding: 10px 20px;
+    }
+
+    .picture {
+        width: 100%;
+    }
+}
